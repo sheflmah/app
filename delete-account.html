@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="إرسال طلب حذف حسابك في تطبيق شيف اللمة إلى إدارة المطعم لمراجعته.">
+<meta name="theme-color" content="#090909">
+<title>طلب حذف الحساب | شيف اللمة</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.delete-form{display:grid;gap:14px;margin-top:20px}
+.delete-form label{display:grid;gap:6px;color:#f2e7d4;font-weight:700}
+.delete-form input,.delete-form textarea,.delete-form select{width:100%;padding:12px 14px;border:1px solid #51432e;border-radius:10px;background:#0d0d0d;color:#fff;font:inherit}
+.delete-form textarea{min-height:110px;resize:vertical}
+.delete-form input:focus,.delete-form textarea:focus,.delete-form select:focus{outline:2px solid #d99b2f;border-color:transparent}
+.delete-form button{border:0;cursor:pointer;font:inherit}
+.hint{font-size:13px;color:#bdb8ae}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="../index.html"><img src="../assets/logo.jpg" alt="شعار شيف اللمة"><span>شيف اللمة</span></a>
+<nav><a href="../index.html">الرئيسية</a><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط والأحكام</a><a href="account.html">الحساب</a><a href="delete-account.html">حذف الحساب</a></nav>
+</div></header>
+<main>
+<section class="pagehead"><div class="wrap"><h1>طلب حذف الحساب</h1><p class="muted">قدّم طلبك وسيتم تحويله إلى إدارة شيف اللمة لمراجعته.</p></div></section>
+<article class="content wrap">
+<p>إذا رغبت في حذف حسابك من تطبيق شيف اللمة، يمكنك تعبئة النموذج التالي. سيتم تجهيز رسالة بريد إلكتروني وإرسالها من خلال تطبيق البريد الموجود على جهازك إلى إدارة المطعم على العنوان <a href="mailto:sheflmah@gmail.com">sheflmah@gmail.com</a>.</p>
+<div class="note">إرسال الطلب لا يعني حذف الحساب فوراً. ستراجع الإدارة الطلب، وقد تتواصل معك للتحقق من ملكية الحساب أو لاستكمال أي معلومات لازمة، ثم تتخذ الإجراء المناسب.</div>
+<form class="delete-form" id="deleteRequest">
+<label>الاسم أو اسم المستخدم
+<input name="customer_name" autocomplete="name" required maxlength="100" placeholder="اكتب الاسم المسجل في الحساب">
+</label>
+<label>رقم الهاتف المرتبط بالحساب
+<input name="phone" type="tel" autocomplete="tel" required maxlength="30" placeholder="رقم الهاتف">
+</label>
+<label>البريد الإلكتروني للتواصل (اختياري)
+<input name="reply_email" type="email" autocomplete="email" maxlength="150" placeholder="example@email.com">
+</label>
+<label>حالة الحساب
+<select name="account_status" required>
+<option value="">اختر حالة الحساب</option>
+<option>أستطيع الدخول إلى الحساب</option>
+<option>لا أستطيع الدخول إلى الحساب</option>
+<option>الحساب لا يعمل أو توجد مشكلة</option>
+<option>لا أعرف حالة الحساب</option>
+</select>
+</label>
+<label>ملاحظات إضافية (اختياري)
+<textarea name="notes" maxlength="1000" placeholder="أي تفاصيل تساعد الإدارة في مراجعة طلبك"></textarea>
+</label>
+<button class="btn" type="submit">إرسال طلب الحذف إلى الإدارة</button>
+<p class="hint">عند الضغط على الزر سيفتح تطبيق البريد لديك برسالة جاهزة. راجع الرسالة ثم اضغط «إرسال» لإيصال الطلب إلى الإدارة.</p>
+</form>
+<h2>ماذا يحدث بعد إرسال الطلب؟</h2>
+<ol>
+<li>يصل طلبك إلى بريد إدارة المطعم: <a href="mailto:sheflmah@gmail.com">sheflmah@gmail.com</a>.</li>
+<li>تراجع الإدارة بيانات الطلب للتحقق من ملكية الحساب.</li>
+<li>قد تتواصل الإدارة معك إذا احتاجت إلى معلومات إضافية.</li>
+<li>بعد الموافقة، تتم معالجة حذف الحساب والبيانات الشخصية المرتبطة به، مع مراعاة أي بيانات يلزم الاحتفاظ بها مؤقتاً لمعالجة طلب قائم أو للوفاء بالتزام نظامي مشروع.</li>
+</ol>
+<h2>مدة المراجعة</h2>
+<p>تتم مراجعة الطلبات في أقرب وقت ممكن. قد تختلف مدة المعالجة بحسب الحاجة إلى التحقق من الحساب أو وجود طلب طعام قيد التنفيذ.</p>
+<div class="note">لا ترسل كلمة المرور أو بيانات بطاقتك البنكية. لا يحتاج فريقنا إلى هذه المعلومات لمراجعة طلب حذف الحساب.</div>
+<p>للتعرف على كيفية استخدام بياناتك، راجع <a href="privacy.html">سياسة الخصوصية</a>.</p>
+</article>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> شيف اللمة. جميع الحقوق محفوظة.</span><div class="small-links"><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="delete-account.html">حذف الحساب</a></div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('deleteRequest').addEventListener('submit',function(event){
+  event.preventDefault();
+  const data=new FormData(this);
+  const subject='طلب حذف حساب - شيف اللمة';
+  const body=[
+    'طلب جديد لمراجعة حذف حساب من تطبيق شيف اللمة',
+    '',
+    'الاسم أو اسم المستخدم: '+data.get('customer_name'),
+    'رقم الهاتف المرتبط بالحساب: '+data.get('phone'),
+    'البريد الإلكتروني للتواصل: '+(data.get('reply_email')||'لم يذكر'),
+    'حالة الحساب: '+data.get('account_status'),
+    'ملاحظات إضافية: '+(data.get('notes')||'لا توجد'),
+    '',
+    'يرجى مراجعة الطلب والتواصل مع العميل عند الحاجة.'
+  ].join('\n');
+  window.location.href='mailto:sheflmah@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body></html>
