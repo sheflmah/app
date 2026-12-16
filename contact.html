@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="تواصل مع إدارة مطعم شيف اللمة للاستفسارات والاقتراحات والشكاوى">
+<meta name="theme-color" content="#090909"><title>اتصل بنا | شيف اللمة</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/logo.jpg" alt="شعار شيف اللمة"><span>شيف اللمة</span></a>
+<nav><a href="index.html">الرئيسية</a><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط والأحكام</a><a href="account.html">الحساب</a><a href="delete-account.html">حذف الحساب</a><a href="contact.html" aria-current="page">اتصل بنا</a></nav></div></header>
+<section class="pagehead"><div class="wrap"><h1>اتصل بنا</h1><p class="muted">يسعدنا تواصلك معنا — نحن هنا لمساعدتك.</p></div></section>
+<article class="content wrap">
+<p>للاستفسارات أو الاقتراحات أو الشكاوى المتعلقة بتطبيق أو خدمات شيف اللمة، يمكنك التواصل مع إدارة المطعم عبر النموذج التالي أو مراسلتنا مباشرة.</p>
+<div class="note">البريد الإلكتروني: <a href="mailto:sheflmah@gmail.com">sheflmah@gmail.com</a></div>
+<form class="form" id="contactForm">
+<label>الاسم<input name="name" required maxlength="100" placeholder="اكتب اسمك"></label>
+<label>رقم الهاتف (اختياري)<input name="phone" type="tel" maxlength="30" placeholder="رقم الهاتف للتواصل"></label>
+<label>البريد الإلكتروني (اختياري)<input name="email" type="email" maxlength="150" placeholder="example@email.com"></label>
+<label>موضوع الرسالة<select name="topic" required><option value="">اختر موضوع الرسالة</option><option>استفسار عام</option><option>مشكلة في طلب</option><option>مشكلة في التطبيق أو الحساب</option><option>اقتراح أو ملاحظة</option><option>شكوى</option><option>أخرى</option></select></label>
+<label>رسالتك<textarea name="message" required maxlength="2000" placeholder="اكتب رسالتك هنا..."></textarea></label>
+<button class="btn" type="submit">إرسال الرسالة</button>
+<p class="muted">سيُفتح تطبيق البريد برسالة جاهزة إلى إدارة شيف اللمة. راجع الرسالة ثم اضغط «إرسال» لإيصالها.</p>
+</form>
+<h2>التواصل المباشر</h2><p>يمكنك مراسلتنا مباشرة عبر البريد الإلكتروني: <a href="mailto:sheflmah@gmail.com">sheflmah@gmail.com</a>.</p>
+</article>
+<script>
+document.getElementById('contactForm').addEventListener('submit',function(e){
+ e.preventDefault();const d=new FormData(this);
+ const body=['رسالة تواصل - شيف اللمة','','الاسم: '+d.get('name'),'رقم الهاتف: '+(d.get('phone')||'لم يذكر'),'البريد الإلكتروني: '+(d.get('email')||'لم يذكر'),'موضوع الرسالة: '+d.get('topic'),'','الرسالة:',d.get('message')].join('\n');
+ location.href='mailto:sheflmah@gmail.com?subject='+encodeURIComponent('رسالة تواصل - شيف اللمة: '+d.get('topic'))+'&body='+encodeURIComponent(body);
+});
+</script>
+<footer><div class="wrap">© <span id="y"></span> شيف اللمة · <span class="links"><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="delete-account.html">حذف الحساب</a><a href="contact.html">اتصل بنا</a></span></div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body></html>
